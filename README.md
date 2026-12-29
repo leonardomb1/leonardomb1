@@ -1,13 +1,9 @@
 # Leonardo Machado Baptista
 
-**Data Platform & AI Engineer** · Indaiatuba, Brazil (UTC-3) · remote, working daily in English
+**Data Platform & AI Engineer** · Indaiatuba, Brazil (UTC-3) · working daily in English
 
-Hi! 👋 I do data analytics at KAEFER and build things at home.
+I've had my fair share of projects. Started with C in college, then some Java and Flutter. After that a data orchestrator in C#, a mesh VPN in Go, and lately a SQL engine in Zig.
 
-📫 [LinkedIn](https://linkedin.com/in/leombaptista) · lmbaudin2013@gmail.com
+Some TypeScript and Svelte when something needs a screen.
 
----
-
-## Currently
-
-- 🎓 Finishing my CST in Systems Analysis and Development (Fatec Indaiatuba, Aug 2026)
+I like the low-level side of data. That's about it.
